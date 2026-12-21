@@ -1,7 +1,7 @@
 # Site settings
 title: KinKinetics
-email: kinkinetics@kinkinetics.com
-description: "Enhancing astronaut resilience and productivity through innovative emotional and psychological support technologies for long-duration space missions."
+email: kavya@kinkinetics.com
+description: "KinKinetics researches how people think, feel and decide under pressure, in isolation and in extreme environments."
 baseurl: "" # the subpath of your site, e.g. /blog/
 url: "https://www.kinkinetics.com" # the base hostname & protocol for your site
 
